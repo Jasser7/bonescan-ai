@@ -24,6 +24,21 @@
 </head>
 <body>
   <div id="boot">BoneScan AI…</div>
+  <input id="xray-input" type="file" accept="image/*" style="position:fixed;width:1px;height:1px;opacity:0;left:-10px;top:-10px" />
+  <script>
+    window.setXrayHandler = function (fn) { window.__xrayCb = fn; };
+    window.openXrayPicker = function () { document.getElementById('xray-input').click(); };
+    (function () {
+      var input = document.getElementById('xray-input');
+      input.addEventListener('change', function () {
+        var f = input.files && input.files[0];
+        if (!f) return;
+        var fr = new FileReader();
+        fr.onload = function () { if (window.__xrayCb) window.__xrayCb(fr.result); input.value = ''; };
+        fr.readAsDataURL(f);
+      });
+    })();
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

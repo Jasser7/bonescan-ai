@@ -1,11 +1,11 @@
 import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
-import 'package:image_picker/image_picker.dart';
 
 import '../app_state.dart';
 import '../app_theme.dart';
 import '../services/inference.dart';
+import '../services/picker.dart';
 import '../strings.dart';
 import '../widgets/ui.dart';
 import 'result_screen.dart';
@@ -24,22 +24,13 @@ class _ScanScreenState extends State<ScanScreen> {
   String? _error;
 
   Future<void> _pick() async {
-    final picker = ImagePicker();
-    final file = await picker.pickImage(source: ImageSource.gallery, imageQuality: 95);
-    if (file == null) return;
-    final bytes = await file.readAsBytes();
+    final picked = await pickXray();
+    if (picked == null) return;
     setState(() {
-      _bytes = bytes;
-      _mime = file.mimeType ?? _guessMime(file.name);
+      _bytes = picked.bytes;
+      _mime = picked.mime;
       _error = null;
     });
-  }
-
-  String _guessMime(String name) {
-    final lower = name.toLowerCase();
-    if (lower.endsWith('.png')) return 'image/png';
-    if (lower.endsWith('.webp')) return 'image/webp';
-    return 'image/jpeg';
   }
 
   Future<void> _analyze() async {
