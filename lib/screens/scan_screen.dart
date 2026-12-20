@@ -122,7 +122,7 @@ class _ScanScreenState extends State<ScanScreen> {
                         const SizedBox(width: 10),
                         Expanded(
                           child: Text(_error!,
-                              style: const TextStyle(
+                              style: const TextStyle(decoration: TextDecoration.none, 
                                   fontSize: 12, color: AppTheme.text)),
                         ),
                       ],
@@ -145,7 +145,7 @@ class _ScanScreenState extends State<ScanScreen> {
                     Expanded(
                       child: Text(s.offlineNote,
                           style:
-                              const TextStyle(fontSize: 12, color: AppTheme.muted)),
+                              const TextStyle(decoration: TextDecoration.none, fontSize: 12, color: AppTheme.muted)),
                     ),
                   ],
                 ),
@@ -181,10 +181,10 @@ class _EmptyPicker extends StatelessWidget {
                 size: 44, color: AppTheme.primary),
             const SizedBox(height: 12),
             Text(label,
-                style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 15)),
+                style: const TextStyle(decoration: TextDecoration.none, fontWeight: FontWeight.w600, fontSize: 15)),
             const SizedBox(height: 4),
             const Text('JPG · PNG',
-                style: TextStyle(fontSize: 12, color: AppTheme.muted)),
+                style: TextStyle(decoration: TextDecoration.none, fontSize: 12, color: AppTheme.muted)),
           ],
         ),
       ),

@@ -15,7 +15,10 @@ class GradientScaffold extends StatelessWidget {
       child: SafeArea(
         top: safe,
         bottom: safe,
-        child: child,
+        child: Material(
+          color: Colors.transparent,
+          child: child,
+        ),
       ),
     );
   }
@@ -94,7 +97,7 @@ class PrimaryButton extends StatelessWidget {
         if (loading || icon != null) const SizedBox(width: 10),
         Text(
           label,
-          style: const TextStyle(
+          style: const TextStyle(decoration: TextDecoration.none, 
             color: AppTheme.bg,
             fontWeight: FontWeight.w700,
             fontSize: 16,
@@ -171,7 +174,7 @@ class Pill extends StatelessWidget {
           ],
           Text(
             text,
-            style: TextStyle(color: color, fontSize: 13, fontWeight: FontWeight.w600),
+            style: TextStyle(decoration: TextDecoration.none, color: color, fontSize: 13, fontWeight: FontWeight.w600),
           ),
         ],
       ),

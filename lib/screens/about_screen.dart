@@ -37,7 +37,7 @@ class AboutScreen extends StatelessWidget {
                       Text(s.appName,
                           style: Theme.of(context).textTheme.titleLarge),
                       Text('v1.0.0',
-                          style: const TextStyle(
+                          style: const TextStyle(decoration: TextDecoration.none, 
                               fontSize: 12, color: AppTheme.muted)),
                     ],
                   ),
@@ -86,7 +86,7 @@ class AboutScreen extends StatelessWidget {
               const SizedBox(width: 10),
               Expanded(
                 child: Text(s.disclaimer,
-                    style: const TextStyle(
+                    style: const TextStyle(decoration: TextDecoration.none, 
                         fontSize: 12.5, color: AppTheme.amber, height: 1.5)),
               ),
             ],
@@ -108,10 +108,10 @@ class _Row extends StatelessWidget {
       padding: const EdgeInsets.symmetric(vertical: 7),
       child: Row(
         children: [
-          Text(label, style: const TextStyle(fontSize: 13, color: AppTheme.muted)),
+          Text(label, style: const TextStyle(decoration: TextDecoration.none, fontSize: 13, color: AppTheme.muted)),
           const Spacer(),
           Text(value,
-              style: const TextStyle(
+              style: const TextStyle(decoration: TextDecoration.none, 
                   fontSize: 13, color: AppTheme.text, fontWeight: FontWeight.w600)),
         ],
       ),

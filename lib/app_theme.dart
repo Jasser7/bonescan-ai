@@ -36,16 +36,17 @@ class AppTheme {
         onSurface: text,
       ),
       textTheme: base.textTheme
-          .apply(fontFamily: 'Tajawal', bodyColor: text, displayColor: text).copyWith(
-            displaySmall: const TextStyle(
+          .apply(fontFamily: 'Tajawal', bodyColor: text, displayColor: text)
+          .copyWith(
+            displaySmall: const TextStyle(decoration: TextDecoration.none, 
                 fontSize: 30, fontWeight: FontWeight.w700, color: text, height: 1.25),
-            headlineMedium: const TextStyle(
+            headlineMedium: const TextStyle(decoration: TextDecoration.none, 
                 fontSize: 23, fontWeight: FontWeight.w700, color: text, height: 1.3),
-            titleLarge: const TextStyle(
+            titleLarge: const TextStyle(decoration: TextDecoration.none, 
                 fontSize: 18, fontWeight: FontWeight.w700, color: text),
-            bodyLarge: const TextStyle(fontSize: 16, color: text, height: 1.55),
-            bodyMedium: const TextStyle(fontSize: 14, color: muted, height: 1.55),
-            labelLarge: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700),
+            bodyLarge: const TextStyle(decoration: TextDecoration.none, fontSize: 16, color: text, height: 1.55),
+            bodyMedium: const TextStyle(decoration: TextDecoration.none, fontSize: 14, color: muted, height: 1.55),
+            labelLarge: const TextStyle(decoration: TextDecoration.none, fontSize: 15, fontWeight: FontWeight.w700),
           ),
       appBarTheme: const AppBarTheme(
         backgroundColor: Colors.transparent,
@@ -55,7 +56,7 @@ class AppTheme {
       ),
       snackBarTheme: const SnackBarThemeData(
         backgroundColor: surfaceAlt,
-        contentTextStyle: TextStyle(color: text, fontFamily: 'Tajawal'),
+        contentTextStyle: TextStyle(decoration: TextDecoration.none, color: text, fontFamily: 'Tajawal'),
         behavior: SnackBarBehavior.floating,
       ),
     );

@@ -106,7 +106,7 @@ class _ResultScreenState extends State<ResultScreen> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(s.confidence,
-                          style: const TextStyle(
+                          style: const TextStyle(decoration: TextDecoration.none, 
                               fontSize: 13, color: AppTheme.muted)),
                       const SizedBox(height: 6),
                       Row(
@@ -116,7 +116,7 @@ class _ResultScreenState extends State<ResultScreen> {
                               style: Theme.of(context).textTheme.headlineMedium),
                           const Spacer(),
                           Text('$percent%',
-                              style: const TextStyle(
+                              style: const TextStyle(decoration: TextDecoration.none, 
                                 fontSize: 26,
                                 fontWeight: FontWeight.w700,
                                 color: AppTheme.primary,
@@ -142,7 +142,7 @@ class _ResultScreenState extends State<ResultScreen> {
                               SizedBox(
                                 width: 118,
                                 child: Text(f.label(s.ar),
-                                    style: const TextStyle(
+                                    style: const TextStyle(decoration: TextDecoration.none, 
                                         fontSize: 13, color: AppTheme.text)),
                               ),
                               Expanded(child: ConfidenceBar(value: e.value)),
@@ -152,7 +152,7 @@ class _ResultScreenState extends State<ResultScreen> {
                                 child: Text(
                                   '${(e.value * 100).toStringAsFixed(1)}%',
                                   textAlign: TextAlign.end,
-                                  style: const TextStyle(
+                                  style: const TextStyle(decoration: TextDecoration.none, 
                                       fontSize: 12, color: AppTheme.muted),
                                 ),
                               ),
@@ -193,7 +193,7 @@ class _ResultScreenState extends State<ResultScreen> {
                       const SizedBox(width: 10),
                       Expanded(
                         child: Text(s.disclaimer,
-                            style: const TextStyle(
+                            style: const TextStyle(decoration: TextDecoration.none, 
                                 fontSize: 12.5, color: AppTheme.amber, height: 1.5)),
                       ),
                     ],
@@ -242,11 +242,11 @@ class _InfoTile extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(title,
-                    style: const TextStyle(
+                    style: const TextStyle(decoration: TextDecoration.none, 
                         fontSize: 13, color: AppTheme.muted)),
                 const SizedBox(height: 4),
                 Text(body,
-                    style: const TextStyle(
+                    style: const TextStyle(decoration: TextDecoration.none, 
                         fontSize: 14.5, color: AppTheme.text, height: 1.5)),
               ],
             ),

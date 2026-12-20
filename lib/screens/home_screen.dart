@@ -107,12 +107,12 @@ class HomeScreen extends StatelessWidget {
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Text(f.label(gArabic.value),
-                                  style: const TextStyle(
+                                  style: const TextStyle(decoration: TextDecoration.none, 
                                       fontWeight: FontWeight.w700,
                                       color: AppTheme.text)),
                               Text(
                                 '${(r.confidence * 100).toStringAsFixed(1)}% · ${_date(r.timestampMs)}',
-                                style: const TextStyle(
+                                style: const TextStyle(decoration: TextDecoration.none, 
                                     fontSize: 12, color: AppTheme.muted),
                               ),
                             ],
@@ -131,7 +131,7 @@ class HomeScreen extends StatelessWidget {
                 const SizedBox(width: 6),
                 Expanded(
                   child: Text(s.privacy,
-                      style: const TextStyle(fontSize: 12, color: AppTheme.muted)),
+                      style: const TextStyle(decoration: TextDecoration.none, fontSize: 12, color: AppTheme.muted)),
                 ),
               ],
             ),
@@ -166,12 +166,12 @@ class _Stat extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(value,
-                  style: const TextStyle(
+                  style: const TextStyle(decoration: TextDecoration.none, 
                       fontSize: 20,
                       fontWeight: FontWeight.w700,
                       color: AppTheme.text)),
               Text(label,
-                  style: const TextStyle(fontSize: 12, color: AppTheme.muted)),
+                  style: const TextStyle(decoration: TextDecoration.none, fontSize: 12, color: AppTheme.muted)),
             ],
           ),
         ],

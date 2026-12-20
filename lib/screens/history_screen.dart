@@ -86,14 +86,14 @@ class HistoryScreen extends StatelessWidget {
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Text(f.label(s.ar),
-                                  style: const TextStyle(
+                                  style: const TextStyle(decoration: TextDecoration.none, 
                                       fontWeight: FontWeight.w700,
                                       fontSize: 15,
                                       color: AppTheme.text)),
                               const SizedBox(height: 3),
                               Text(
                                 '${(r.confidence * 100).toStringAsFixed(1)}% · ${_format(r.timestampMs)}',
-                                style: const TextStyle(
+                                style: const TextStyle(decoration: TextDecoration.none, 
                                     fontSize: 12, color: AppTheme.muted),
                               ),
                             ],

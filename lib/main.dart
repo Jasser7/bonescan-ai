@@ -28,7 +28,14 @@ class BoneScanApp extends StatelessWidget {
           builder: (context, child) {
             return Directionality(
               textDirection: ar ? TextDirection.rtl : TextDirection.ltr,
-              child: child ?? const SizedBox.shrink(),
+              child: DefaultTextStyle(
+                style: const TextStyle(
+                  fontFamily: 'Tajawal',
+                  color: AppTheme.text,
+                  decoration: TextDecoration.none,
+                ),
+                child: child ?? const SizedBox.shrink(),
+              ),
             );
           },
           home: const SplashScreen(),

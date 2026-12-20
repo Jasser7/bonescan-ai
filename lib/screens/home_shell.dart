@@ -67,10 +67,10 @@ class _TopBar extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(s.appName,
-                  style: const TextStyle(
+                  style: const TextStyle(decoration: TextDecoration.none, 
                       fontSize: 17, fontWeight: FontWeight.w700, color: AppTheme.text)),
               Text(s.appLatin,
-                  style: const TextStyle(fontSize: 11, color: AppTheme.muted)),
+                  style: const TextStyle(decoration: TextDecoration.none, fontSize: 11, color: AppTheme.muted)),
             ],
           ),
           const Spacer(),
@@ -84,7 +84,7 @@ class _TopBar extends StatelessWidget {
                 side: const BorderSide(color: AppTheme.line),
               ),
             ),
-            child: Text(s.language, style: const TextStyle(fontSize: 13)),
+            child: Text(s.language, style: const TextStyle(decoration: TextDecoration.none, fontSize: 13)),
           ),
         ],
       ),
@@ -138,7 +138,7 @@ class BottomNav extends StatelessWidget {
                   size: 20, color: active ? AppTheme.primary : AppTheme.muted),
               const SizedBox(height: 4),
               Text(label,
-                  style: TextStyle(
+                  style: TextStyle(decoration: TextDecoration.none, 
                     fontSize: 12,
                     color: active ? AppTheme.primary : AppTheme.muted,
                     fontWeight: active ? FontWeight.w700 : FontWeight.w500,

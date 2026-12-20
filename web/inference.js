@@ -2,13 +2,13 @@
    Loads the converted Keras model with TensorFlow.js and exposes
    window.bonesPredict(dataUrl) -> Promise<JSON string {probs:[...]}> */
 (function () {
-  var MODEL_URL = 'models/bones/model.json';
+  var MODEL_URL = 'models/bones/model.json?v=3';
   var SIZE = 640;
   var modelPromise = null;
 
   function loadModel() {
     if (!modelPromise) {
-      modelPromise = tf.loadLayersModel(MODEL_URL).catch(function (e) {
+      modelPromise = tf.loadGraphModel(MODEL_URL).catch(function (e) {
         modelPromise = null;
         throw e;
       });
@@ -35,7 +35,8 @@
       var ctx = canvas.getContext('2d');
       ctx.drawImage(img, 0, 0, SIZE, SIZE);
       var input = tf.browser.fromPixels(canvas).toFloat().div(255).expandDims(0);
-      var output = model.predict(input);
+      var output = model.execute(input);
+      if (Array.isArray(output)) { output = output[0]; }
       var probs = Array.prototype.slice.call(await output.data());
       input.dispose();
       output.dispose();
