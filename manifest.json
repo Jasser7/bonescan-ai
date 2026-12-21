@@ -1,11 +1,11 @@
 {
-  "name": "BoneScan AI",
-  "short_name": "BoneScan",
+  "name": "بونزكان — BoneScan AI",
+  "short_name": "بونزكان",
   "start_url": ".",
   "display": "standalone",
   "background_color": "#0A1521",
   "theme_color": "#0A1521",
-  "description": "Bone fracture detection from X-ray images, running in the browser.",
+  "description": "بونزكان — تطبيق عربي بيقرا صورة أشعة العظام ويحدد نوع الكسر المحتمل ونسبة الثقة وخطة العلاج على ٦ فئات، بالعربي والإنجليزي.",
   "orientation": "portrait-primary",
   "prefer_related_applications": false,
   "icons": [
