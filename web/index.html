@@ -4,15 +4,21 @@
   <base href="$FLUTTER_BASE_HREF">
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="BoneScan AI - bone fracture detection from X-ray images, running fully in the browser.">
+  <meta name="description" content="بونزكان — تطبيق عربي بيقرا صورة أشعة العظام ويحدد نوع الكسر المحتمل ونسبة الثقة وخطة العلاج على ٦ فئات، بالعربي والإنجليزي.">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="BoneScan AI">
+  <meta name="apple-mobile-web-app-title" content="بونزكان">
   <meta name="theme-color" content="#0A1521">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
   <link rel="icon" type="image/png" href="favicon.png"/>
-  <title>BoneScan AI</title>
+  <title>بونزكان — فحص الكسور من صورة أشعة</title>
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jasser7.github.io/bonescan-ai/">
+  <meta property="og:title" content="بونزكان — فحص الكسور من صورة أشعة">
+  <meta property="og:description" content="بونزكان — تطبيق عربي بيقرا صورة أشعة العظام ويحدد نوع الكسر المحتمل ونسبة الثقة وخطة العلاج على ٦ فئات، بالعربي والإنجليزي.">
+  <meta property="og:image" content="https://jasser7.github.io/portfolio/assets/shots/shot-bonescan-d.webp">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="manifest" href="manifest.json">
   <script src="vendor/tf.min.js"></script>
   <script src="inference.js?v=4"></script>
@@ -23,7 +29,7 @@
   </style>
 </head>
 <body>
-  <div id="boot">BoneScan AI…</div>
+  <div id="boot">بونزكان…</div>
   <input id="xray-input" type="file" accept="image/*" style="position:fixed;width:1px;height:1px;opacity:0;left:-10px;top:-10px" />
   <script>
     window.setXrayHandler = function (fn) { window.__xrayCb = fn; };
